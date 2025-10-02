@@ -1,0 +1,10 @@
+Name: Open Weather API
+secret: 
+weatherProperties:
+  units:
+  lang:
+locations:
+redis:
+  addr:
+  password: 
+  db:
